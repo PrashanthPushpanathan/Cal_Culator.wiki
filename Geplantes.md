@@ -1,40 +1,61 @@
 ## Meilensteine
-
+Die Meilensteine findest du [hier](https://github.com/PrashanthPushpanathan/Cal_Culator/milestones).
 
 ## UserStories
 #### 1 Bar Code scannen
 
 
+---
 #### 2 Alle Nährwerte und Inhaltstoffe
 
 
+---
 #### 3 Kalenderansicht für die Ernährungshistorie
 Als Benutzer möchte ich auf einen Kalender zugreifen können, um vergangene Mahlzeiten und Kalorien zu sehen, damit ich einen Überblick über meine Ernährungsgewohnheiten habe.
-**Akzeptanzkriterium:** Der Kalender zeigt an jedem Tag, was ich gegessen habe, mit den entsprechenden Kalorienangaben.
 
+DoD:
+Der Kalender zeigt an jedem Tag, was ich gegessen habe, mit den entsprechenden Kalorienangaben.
+
+---
 #### 4 Farbliche Markierung der Kaloriendaten
 Als Benutzer möchte ich sehen, ob ich mein Kalorienziel an einem bestimmten Tag überschritten habe, damit ich meine Ernährung besser anpassen kann.
-**Akzeptanzkriterium:** An Tagen, an denen das Kalorienziel überschritten wurde, wird der Tag rot markiert, an Tagen, an denen das Ziel eingehalten wurde, grün.
 
+DoD: 
+An Tagen, an denen das Kalorienziel überschritten wurde, wird der Tag rot markiert, an Tagen, an denen das Ziel eingehalten wurde, grün.
+
+---
 #### 5 Tägliche Schrittzählung und Kalorienverbrauch
 Als Benutzer möchte ich meine täglichen Schritte eingeben können, damit ich sehen kann, wie viele Kalorien ich durch Bewegung verbrannt habe.
-**Akzeptanzkriterium:** Basierend auf meinen persönlichen Daten (Gewicht, Größe, Alter) und den eingegebenen Schritten wird der Kalorienverbrauch berechnet und angezeigt.
 
+DoD:
+Basierend auf meinen persönlichen Daten (Gewicht, Größe, Alter) und den eingegebenen Schritten wird der Kalorienverbrauch berechnet und angezeigt.
+
+---
 #### 6 Food API Integration
 Als Benutzer möchte ich nach Lebensmitteln suchen können, damit ich schnell die Nährwertinformationen zu verschiedenen Produkten finde.
-**Akzeptanzkriterium:** Eine Suchfunktion ermöglicht es mir, Lebensmittel zu finden und in meinen Ernährungskalender aufzunehmen.
 
+DoD: 
+Eine Suchfunktion ermöglicht es mir, Lebensmittel zu finden und in meinen Ernährungskalender aufzunehmen.
+
+---
 #### 7 Allergie-Management mit AI-Unterstützung
 Als Benutzer möchte ich meine Allergien in der App hinterlegen können, damit ich benachrichtigt werde, wenn ein Lebensmittel, das ich hinzufügen möchte, meine Allergene enthält.
-**Akzeptanzkriterium:** Wenn ein Foto von einem Lebensmittel hochgeladen wird, analysiert die AI die Zutaten und warnt mich bei einem Allergieverdacht.
 
+DoD:
+Wenn ein Foto von einem Lebensmittel hochgeladen wird, analysiert die AI die Zutaten und warnt mich bei einem Allergieverdacht.
+
+---
 #### 8 Login und Benutzerverwaltung
 Als neuer Benutzer möchte ich mich anmelden können, damit ich mein persönliches Profil in der App erstellen und meine Daten speichern kann.
-**Akzeptanzkriterium:** Ein Login- und Registrierungsprozess ermöglicht es mir, ein Konto mit einer E-Mail-Adresse zu erstellen und mich sicher anzumelden.
 
+DoD:
+Ein Login- und Registrierungsprozess ermöglicht es mir, ein Konto mit einer E-Mail-Adresse zu erstellen und mich sicher anzumelden.
+
+---
 #### 9 Eindeutige Benutzernamen
 Als Benutzer möchte ich, dass mein Benutzername eindeutig ist, damit keine Verwirrung mit anderen Benutzern entsteht.
-**Akzeptanzkriterium:** Es ist nur möglich, einen Benutzernamen zu wählen, der noch nicht vergeben wurde.
 
+DoD:
+Es ist nur möglich, einen Benutzernamen zu wählen, der noch nicht vergeben wurde.
 
 ## Anforderungen
