@@ -3,10 +3,16 @@ Die Meilensteine findest du [hier](https://github.com/PrashanthPushpanathan/Cal_
 
 ## UserStories
 #### 1 Bar Code scannen
+Als Benutzer will ich mit der Kamera den Barcode eines Lebensmittels scannen, um das Produkt zu erkennen, damit ich es in meinen Ernährungskalender aufnehmen kann.
+
+DoD:
 
 
 ---
 #### 2 Alle Nährwerte und Inhaltstoffe
+Als Benutzer will ich alle Nährwährte und Inhaltsstoffe speichern können, um 
+
+DoD:
 
 
 ---
