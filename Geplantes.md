@@ -10,7 +10,7 @@ DoD:
 
 ---
 #### 2 Alle Nährwerte und Inhaltstoffe
-Als Benutzer will ich alle Nährwährte und Inhaltsstoffe speichern können, um 
+Als Benutzer will ich alle Nährwährte und Inhaltsstoffe speichern können, um Mahlzeiten genauer zu speichern, damit ich mein Ernährung noch genauer dokumentieren kann.
 
 DoD:
 
