@@ -2,6 +2,9 @@
 Die Meilensteine findest du [hier](https://github.com/PrashanthPushpanathan/Cal_Culator/milestones).
 
 ## UserStories
+### Definition of Done
+Eine Userstory ist erst fertig wenn sie 
+
 #### 1 Bar Code scannen
 Als Benutzer will ich mit der Kamera den Barcode eines Lebensmittels scannen, um das Produkt zu erkennen, damit ich es in meinen Ernährungskalender aufnehmen kann.
 
