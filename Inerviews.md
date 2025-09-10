@@ -1,10 +1,8 @@
 # Interviews
 
 
-## **Interviews 1:**
-
-#### Steckbrief Person:
-**Karem**
+## Interviews 1:
+#### Steckbrief Karem:
 * 20 Jahre alt
 * Sportlich
 * Achtet auf seine Kalorien und Makros
@@ -35,8 +33,7 @@ Würdest du die App weiterempfehlen?
 Ja, vor allem für Menschen, die ihre Ernährung bewusst kontrollieren wollen. Ich denke, sie kann ihnen viel helfen.
 
 ## **Interviews 2:**
-#### Steckbrief Person:
-**Christine**
+#### Steckbrief Christine:
 * 47 Jahre alt 
 * Hat eine Essens bedingte Allergie
 * Achtet auf ihre Gesundheit und auf spezifische Inhaltsstoffe
