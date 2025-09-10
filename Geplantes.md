@@ -6,14 +6,14 @@ Die Meilensteine findest du [hier](https://github.com/PrashanthPushpanathan/Cal_
 Als Benutzer will ich mit der Kamera den Barcode eines Lebensmittels scannen, um das Produkt zu erkennen, damit ich es in meinen Ernährungskalender aufnehmen kann.
 
 DoD:
-
+Mit der Kamera kann durch den Barcode eine Lebensmittel erkennt werden und im Ernährungskalender gespeichert werden.
 
 ---
 #### 2 Alle Nährwerte und Inhaltstoffe
 Als Benutzer will ich alle Nährwährte und Inhaltsstoffe speichern können, um Mahlzeiten genauer zu speichern, damit ich mein Ernährung noch genauer dokumentieren kann.
 
 DoD:
-
+Jedes gespeicherte Lebensmittel wird mit all seinen Inhaltstoffen und Nährwerten im Ernährungskalender gespeichert.
 
 ---
 #### 3 Kalenderansicht für die Ernährungshistorie
