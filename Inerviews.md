@@ -8,28 +8,28 @@
 * Achtet auf seine Kalorien und Makros
 
 #### Interview:
-**Samim (Interviewer)**: <br> 
+##### Samim (Interviewer):
 Hallo Kerem, danke dass du dir Zeit nimmst. Hast du die Cal-Culator App dir angeschaut?
 
-**Kerem:** <br> 
+##### Kerem:
 Ja, ich habe sie mir angeschaut.
 
-**Samim (Interviewer):** <br>
+##### Samim (Interviewer):
 Was sind die größten Vorteile der App für dich?
 
-**Kerem:** <br> 
+##### Kerem:
 Ich finde es sehr praktisch, dass die App sowohl Fotos als auch manuelle Eingaben unterstützt. So kann ich immer sicherstellen, dass meine Nährwertdaten korrekt sind.
 
-**Samim (Interviewer):** <br> 
+##### Samim (Interviewer):
 Was könnte die App noch besser machen?
 
-**Kerem:** <br> 
+##### Kerem: 
 Die Benutzeroberfläche könnte etwas intuitiver gestaltet werden. Es dauert manchmal eine Weile, bis man alle Funktionen gefunden hat.
 
-**Samim (Interviewer):** <br> 
+##### Samim (Interviewer): 
 Würdest du die App weiterempfehlen?
 
-**Kerem:** <br> 
+##### Kerem: 
 Ja, vor allem für Menschen, die ihre Ernährung bewusst kontrollieren wollen. Ich denke, sie kann ihnen viel helfen.
 
 ## **Interviews 2:**
@@ -39,30 +39,30 @@ Ja, vor allem für Menschen, die ihre Ernährung bewusst kontrollieren wollen. I
 * Achtet auf ihre Gesundheit und auf spezifische Inhaltsstoffe
 
 #### Interview:
-**Micha (Interviewer):**  
+##### Micha (Interviewer):
 Hallo Christine, danke, dass du dir Zeit nimmst. Hast du die Cal-Culator App dir angeschaut?
 
-**Christine:**  
+##### Christine: 
 Ja, ich habe mir die App Cal-Culator angeschaut.
 
-**Micha (Interviewer):**  
+##### Micha (Interviewer):
 Was sind die größten Vorteile der App für dich?
 
-**Christine:**  
+##### Christine:
 Es ist eine sehr gute Idee und könnte auch etwas für mich sein. Ich wäre aber an mehr als nur den Proteinen, Kohlenhydraten und Fetten interessiert. Sondern ich würde alle Inhaltsstoffe dokumentiert haben und eine Art von Filter oder Suche für diese haben.
 
-**Micha (Interviewer):**  
+##### Micha (Interviewer):
 Meine nächste Frage wurde schon ein bisschen beantwortet. Gibt es noch mehr, was man an der App noch besser machen könnte?
 
-**Christine:**  
+##### Christine: 
 Nicht wirklich. Wie schon gesagt, brauche ich eine genaue Liste von den Inhaltsstoffen.
 
-**Micha (Interviewer):**  
+##### Micha (Interviewer):  
 Würdest du die App weiterempfehlen?
 
-**Christine:**  
+##### Christine:
 Ja, und wenn es Inhaltsstoffe speichern und filtern kann, würde ich es sehr gerne selbst benutzen.
 
-**Micha (Interviewer):**  
+##### Micha (Interviewer):
 Okay, danke für deine Zeit. Wenn du willst, kannst du gerne unsere verbesserte App testen, wenn sie fertig ist.
 
