@@ -4,5 +4,5 @@
 * [Geplant](./Geplantes)
    * [Meilensteine](./Geplantes#meilensteine)
    * [UserStories](./Geplantes#userstories)
-   * [Anfroderungen](./Geplantes#anforderungen)
+   * [Anforderungen](./Geplantes#anforderungen)
 * [Interviews](./interviews)
