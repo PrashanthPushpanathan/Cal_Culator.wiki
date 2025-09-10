@@ -2,7 +2,7 @@
 
 
 ## UserStories
-### 2 Kalenderansicht für die Ernährungshistorie
+#### 2 Kalenderansicht für die Ernährungshistorie
 **Als Benutzer möchte ich auf einen Kalender zugreifen können, um vergangene Mahlzeiten und Kalorien zu sehen, damit ich einen Überblick über meine Ernährungsgewohnheiten habe.**  
 **Akzeptanzkriterium:** Der Kalender zeigt an jedem Tag, was ich gegessen habe, mit den entsprechenden Kalorienangaben.
 
