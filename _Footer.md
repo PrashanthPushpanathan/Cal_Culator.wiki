@@ -4,7 +4,7 @@ Dieses Wiki enthält alle wichtigen Dokumentationen für das **Cal-Culator**-Pro
 
 ## Seiten:
 - **[Cal-Culator Origin](./Cal-Culator-Origin)**: Erfahren Sie mehr über die Herkunft und das Ziel der Cal-Culator-App.
-- **[Geplant](./Geplant)**: Sehen Sie sich die Planungsdokumente an, einschließlich Meilensteinen, User Stories und Anforderungen.
+- **[Geplant](./Geplantes)**: Sehen Sie sich die Planungsdokumente an, einschließlich Meilensteinen, User Stories und Anforderungen.
 - **[User Stories](./UserStories)**: Detaillierte User Stories für die Funktionen und Merkmale der App.
 - **[Anforderungen](./Anforderungen)**: Spezifische Anforderungen für die Funktionen, Technologie und das Design der App.
 - **[Interviews](./Interviews)**: Einblicke aus Nutzerforschung und Interviews mit potenziellen App-Nutzern.
