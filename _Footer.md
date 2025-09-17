@@ -1,4 +1,6 @@
 
 
 ---
-**[Zurück zu Read ME](../)**
+Zurück ins **[Home](../wiki)**
+
+Lese auch noch das **[ReadMe](../)**
