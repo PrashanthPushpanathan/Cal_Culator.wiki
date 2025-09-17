@@ -35,6 +35,7 @@ Ein einfaches, interaktives Kalender-Widget wird im Frontend dargestellt.
 * [Issue 9](https://github.com/PrashanthPushpanathan/Cal_Culator/issues/9)
    * [Issue 18](https://github.com/PrashanthPushpanathan/Cal_Culator/issues/18)
    * [Issue 19](https://github.com/PrashanthPushpanathan/Cal_Culator/issues/19)
+
 Als Benutzer möchte ich sehen, ob ich mein Kalorienziel an einem bestimmten Tag überschritten habe, damit ich meine Ernährung besser anpassen kann.
 
 Akzeptanzkriterien: 
