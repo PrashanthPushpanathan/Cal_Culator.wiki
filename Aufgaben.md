@@ -6,10 +6,7 @@ Wir müssen zwei Interviews am Telefon machen um Feedback zu unserer App zu beko
 
 ### Customer Journey 
 Unsere Customer Journey fängt bei einer Person, die sich mit ihrer stark mit ihrer Nahrung auseinander setzt, an.
-Das Customer Jouney unserer Kunden kann an verschiedenen Orten starteten:
-* im warte Zimmer einer-m:
-   * Ehrnährungsberater-in
-   * Artzt-in
+Unser Customer Journey startet im Wartezimmer eines Ehrnährungsberaters, Arztes und/oder Allergieklinik Flyer oder Plakate mit einem QR-Code platzieren.
 
 
 ### Aufgabe 03.1 
