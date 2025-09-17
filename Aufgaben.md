@@ -7,10 +7,8 @@ Wir müssen zwei Interviews am Telefon machen um Feedback zu unserer App zu beko
 
 #### Customer Journey 
 
-[mehr lesen](../wiki/Customer-Journey) 
+Unsere Customer Journey fängt in der einer Person, die sich mit ihrer stark mit ihrer Nahrung auseinander setzt, an.
+
 
 #### 03.1 Angebot (+ Slogan)
 
-
-[mehr lesen über unser Angeot](../wiki/Customer-Journey) 
-[mehr lesen über Slogen](../wiki/Customer-Journey) 
