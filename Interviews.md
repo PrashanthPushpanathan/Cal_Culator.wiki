@@ -1,4 +1,3 @@
-# Interviews
 Wir haben zwei Interviews gemacht, um Feedback und innovations Ideen zu bekommen. 
 Wir haben uns die Interviewpartner sorgfältig ausgewählt. 
 Usere 
