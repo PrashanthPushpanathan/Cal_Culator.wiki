@@ -10,6 +10,11 @@
 
 #### Prashant
 
+#### Prashanth
+- Coding mit C#
+- Dokumentieren
+- Fokussieren auf bestimmtes Thema
+
 
 ### 03.3 Produktion
 
