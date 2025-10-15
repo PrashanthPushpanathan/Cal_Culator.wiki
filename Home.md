@@ -11,4 +11,5 @@ Dieses Wiki enthält alle wichtigen Dokumentationen für das **Cal-Culator**-Pro
 
 ## Wiki lokal klonen:
 Sie können das gesamte Wiki lokal klonen, um es offline anzuzeigen:
+
 `git clone https://github.com/PrashanthPushpanathan/Cal_Culator.wiki.git`
