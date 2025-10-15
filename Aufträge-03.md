@@ -29,14 +29,19 @@ CalCulator bietet:
 * Appstore `für den Vertrieb`
 
 ## 03.5 Ausgaben
+#### Arbeitskosten
+Diese sind hier nicht eigerechnet, da wir im Moment noch von der Schule/zu Hause arbeiten, die IDEs und Geräte vorhanden sind.
+Wenn wir unsere Firma dann, nach der Schule
+
 #### ChatGPT
 Wenn eine Person die AI Features in unserer App benutzt fallen kosten an. Wir decken diese mit einem Abo die einem zugriff auf jene Features gibt. So kommen sind die Kosten gedeckt und wir machen damit auch Profit.
 
-#### App Stores
+#### AppStores und Play Store
 Beim Android PlayStore kostet ein Dev-Account, um Apps bereit zu stellen, eine Einmalgebühr von 25 fr.
 Um Apps im AppStore auf IOS zu veröffentlichen muss man im Jahr 99 fr. bezahlen.
 
-Zusätzlich muss man auf alle in-App Verkäufe die wir machen(Auch Abos). 20% an den Store aus der die App kommt bezahlen.
+#### Provision der Stores
+Zusätzlich muss man auf alle in-App Verkäufe die wir verkaufen eine Provision an den Store zahlen(Auch Abos). 
 
 #### Expo
 Bei unserm Deployment per Expo können witere Kosten sein.
@@ -45,3 +50,18 @@ Wenn wir zu über 1000 Updates übersteigen müssen wir zu ihrem Abo-Plan upgrad
 
 #### Werbung
 Bei jeglicher Werbung können verschiedene Kosten anfallen.
+
+## 03.6 Ausgaben
+Wir werden ein Abo model haben und die
+
+Simple Features | AI und Produktsuche | Allergie Analyse
+---|---|----
+Free | 4.99 | 7.99 
+
+- Vielleicht Werbung schalten `um zum Abo pushen`
+- Vielleicht Modular aufgebaut
+
+## 03.7 Kalkulation
+
+
+
