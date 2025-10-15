@@ -2,6 +2,7 @@
 #### Micha
 - Teamleitung
 - Code-Verständnis
+- Zielorientiert
 
 #### Samim 
 - React Native
