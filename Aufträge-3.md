@@ -1,5 +1,9 @@
 ### 03.1 Kernfähigkeiten
+#### Micha
 
+#### Samim 
+
+#### Prashant
 
 
 ### 03.3 Produktion
