@@ -1,15 +1,12 @@
 ### 03.1 Kernfähigkeiten
 #### Micha
-- Teamleitung
-- Code-Verständnis
 
 #### Samim 
+
 - React Native
 - Typescript
 - Datenmanagement
 - Fehlerbehandlung
-
-#### Prashant
 
 #### Prashanth
 - Coding mit C#
