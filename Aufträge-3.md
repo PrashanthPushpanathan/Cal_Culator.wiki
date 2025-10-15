@@ -3,6 +3,11 @@
 
 #### Samim 
 
+- React Native
+- Typescript
+- Datenmanagement
+- Fehlerbehandlung
+
 #### Prashant
 
 
