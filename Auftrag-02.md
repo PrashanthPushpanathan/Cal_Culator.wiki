@@ -1,4 +1,4 @@
-# Aufträge 02 - Problemlösungs-Potential und Zielgruppe
+# Auftrag 02 - Problemlösungs-Potential und Zielgruppe
 ### 02.1 Ansoff-Matrix
 ### 02.2 3-Horizonte
 ### 02.3 Megatrend-Map
