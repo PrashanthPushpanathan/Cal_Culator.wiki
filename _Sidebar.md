@@ -5,7 +5,7 @@
    * [Meilensteine](./Geplantes#meilensteine)
    * [UserStories](./Geplantes#userstories)
    * [Anforderungen](./Geplantes#anforderungen)
-* [Aufträge](../Aufträge)
+* [Aufträge](./Aufträge)
    * [Auftrag 1](./Auftrag-1)
    * [Auftrag 2](./Auftrag-2)
    * [Auftrag 3](./Auftrag-3)
