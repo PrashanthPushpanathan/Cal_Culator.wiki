@@ -1,4 +1,4 @@
-# Auftrag Kapitel 03 - Business Model
+# Auftrag 03 - Business Model
 
 ## 3.1 Angebot
 CalCulator bietet:
