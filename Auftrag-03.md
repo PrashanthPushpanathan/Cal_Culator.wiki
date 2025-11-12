@@ -77,4 +77,11 @@ Free | 4.99/m | 7.99/m
 ## 03.7 Kalkulation
 
 ## 03.8 Risiken
+Extern:
+* AI nicht mehr geht
+* Bessere konkurenz / Billigere konkurenz
+* Appstores abgehlent
+
+Intern:
+Partner lehnen ab
 
