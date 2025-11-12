@@ -64,7 +64,7 @@ Diese Tabelle ist basierend auf den Offiziellen Zahlen aus 2025 auf der [Expo.de
 #### Werbung
 Bei jeglicher Werbung können verschiedene Kosten anfallen.
 
-## 03.6 Ausgaben
+## 03.6 Einnahmen
 Wir werden ein Abo model haben und die
 
 Simple Features | AI und Produktsuche | Allergie Analyse
