@@ -81,7 +81,8 @@ Extern:
 * AI nicht mehr geht
 * Bessere konkurenz / Billigere konkurenz
 * Appstores abgehlent
+* Partner lehnen ab
 
 Intern:
-Partner lehnen ab
+* Wir erreichen unsere Milestones nicht in der gegebenen Zeit
 
