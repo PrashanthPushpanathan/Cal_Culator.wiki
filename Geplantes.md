@@ -10,6 +10,7 @@ Eine Userstory ist erst fertig wenn sie
    * [Issue 37](https://github.com/PrashanthPushpanathan/Cal_Culator/issues/37)
    * [Issue 38](https://github.com/PrashanthPushpanathan/Cal_Culator/issues/38)
    * [Issue 39](https://github.com/PrashanthPushpanathan/Cal_Culator/issues/39)
+
 Als Benutzer will ich mit der Kamera den Barcode eines Lebensmittels scannen, um das Produkt zu erkennen, damit ich es in meinen Ernährungskalender aufnehmen kann.
 
 - Mit der Kamera kann durch den Barcode ein Lebensmittel erkannt werden.
@@ -21,6 +22,7 @@ Als Benutzer will ich mit der Kamera den Barcode eines Lebensmittels scannen, um
    * [Issue 15](https://github.com/PrashanthPushpanathan/Cal_Culator/issues/37)
    * [Issue 16](https://github.com/PrashanthPushpanathan/Cal_Culator/issues/38)
    * [Issue 17](https://github.com/PrashanthPushpanathan/Cal_Culator/issues/39)
+
 Als Benutzer will ich alle Nährwährte und Inhaltsstoffe speichern können, um Mahlzeiten genauer zu speichern, damit ich mein Ernährung noch genauer dokumentieren kann.
 
 - Jedes gespeicherte Lebensmittel wird mit all seinen Inhaltstoffen und Nährwerten im Ernährungskalender gespeichert.
