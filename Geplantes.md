@@ -28,10 +28,10 @@ Als Benutzer will ich alle Nährwährte und Inhaltsstoffe speichern können, um 
 - Jedes gespeicherte Lebensmittel wird mit all seinen Inhaltstoffen und Nährwerten im Ernährungskalender gespeichert.
 ---
 #### 3 Kalenderansicht für die Ernährungshistorie
-* [Issue 40](https://github.com/PrashanthPushpanathan/Cal_Culator/issues/40)
-   * [Issue 41](https://github.com/PrashanthPushpanathan/Cal_Culator/issues/41)
-   * [Issue 42](https://github.com/PrashanthPushpanathan/Cal_Culator/issues/42)
-   * [Issue 43](https://github.com/PrashanthPushpanathan/Cal_Culator/issues/43)
+* [Issue 8](https://github.com/PrashanthPushpanathan/Cal_Culator/issues/8)
+   * [Issue 15](https://github.com/PrashanthPushpanathan/Cal_Culator/issues/15)
+   * [Issue 16](https://github.com/PrashanthPushpanathan/Cal_Culator/issues/16)
+   * [Issue 17](https://github.com/PrashanthPushpanathan/Cal_Culator/issues/17)
 
 Als Benutzer möchte ich auf einen Kalender zugreifen können, um vergangene Mahlzeiten und Kalorien zu sehen, damit ich einen Überblick über meine Ernährungsgewohnheiten habe.
 
