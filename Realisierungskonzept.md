@@ -66,3 +66,18 @@ Das System folgt dem klassischen Drei-Schichten-Modell:
 - Präsentationsschicht: Benutzerschnittstelle
 - Applikationsschicht: Kapselt die Geschäftslogik
 - Persistenzschicht: Verantwortlich für Datenspeicherung
+
+### Sicherheit und Datenschutz
+
+Technologie: OAuth 2.0 für Authentifizierung
+
+#### Authentifizierung & Autorisierung
+- Nutzt JWT für sichere Nutzeranmeldungen
+- Unterscheidet zwischen:
+  - regulären Nutzern
+  - Admins
+
+#### Verschlüsselung und Datensicherheit
+- Alle gespeicherten Daten sind verschlüsselt
+- Kommunikation zwischen App und Server erfolgt ausschliesslich über HTTPS
+- Bilder werden nur temporär gespeichert und nach der Analyse gelöscht
