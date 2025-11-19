@@ -277,5 +277,5 @@ Die Typografie definiert die Schriftarten und deren Verwendung im gesamten Desig
 ### Anwendung der Farben und Typografie
 
 - **Farben:** Die oben definierten Farben sollten in allen UI-Komponenten einheitlich angewendet werden. Primärfarben sollen für die wichtigsten Aktionen und visuelle Hervorhebungen verwendet werden, während Akzentfarben für Sekundärelemente genutzt werden.
-- **Typografie:** Die Schriftarten und -größen müssen in Übereinstimmung mit den Designrichtlinien verwendet werden, um Konsistenz zu gewährleisten und die Benutzerfreundlichkeit zu maximieren.
+- **Typografie:** Die Schriftarten und -grössen müssen in Übereinstimmung mit den Designrichtlinien verwendet werden, um Konsistenz zu gewährleisten und die Benutzerfreundlichkeit zu maximieren.
 
