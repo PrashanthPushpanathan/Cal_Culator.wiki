@@ -171,3 +171,111 @@ Technologie: OAuth 2.0 für Authentifizierung
   - Ohne unnötige Ablenkung seine Mahlzeiten aufnimmt
   - Nährwerte überwacht
   - Fortschritte in Bezug auf Ziele und vergangene Einträge verfolgen kann
+
+## Farben und Typografie
+
+### Farbpalette
+
+Die Farbpalette definiert die Haupt- und Akzentfarben der App und sorgt für Konsistenz im Design. Sie wird in allen UI-Komponenten verwendet, um eine einheitliche und benutzerfreundliche Benutzeroberfläche zu gewährleisten.
+
+#### Primärfarben:
+
+- **Hauptfarbe (Primärfarbe):**  
+  - **Hex:** `#FF5722`  
+  - **RGB:** `rgb(255, 87, 34)`  
+  - **Verwendung:** Wird für Buttons, Header und Hauptaktionen verwendet.
+
+- **Sekundärfarbe:**  
+  - **Hex:** `#4CAF50`  
+  - **RGB:** `rgb(76, 175, 80)`  
+  - **Verwendung:** Wird für Bestätigungsmeldungen und positive Benachrichtigungen verwendet.
+
+#### Akzentfarben:
+
+- **Akzentfarbe 1:**  
+  - **Hex:** `#3F51B5`  
+  - **RGB:** `rgb(63, 81, 181)`  
+  - **Verwendung:** Wird für Links, Icons und sekundäre Buttons verwendet.
+
+- **Akzentfarbe 2:**  
+  - **Hex:** `#FFC107`  
+  - **RGB:** `rgb(255, 193, 7)`  
+  - **Verwendung:** Wird für Benachrichtigungen und Call-to-Action-Elemente verwendet.
+
+#### Hintergrundfarben:
+
+- **Primärer Hintergrund:**  
+  - **Hex:** `#FFFFFF`  
+  - **RGB:** `rgb(255, 255, 255)`  
+  - **Verwendung:** Wird als Hintergrundfarbe für den gesamten Hauptinhalt verwendet.
+
+- **Sekundärer Hintergrund:**  
+  - **Hex:** `#F5F5F5`  
+  - **RGB:** `rgb(245, 245, 245)`  
+  - **Verwendung:** Wird für sekundäre Bereiche wie Formulare und Karten verwendet.
+
+#### Textfarben:
+
+- **Primäre Textfarbe:**  
+  - **Hex:** `#212121`  
+  - **RGB:** `rgb(33, 33, 33)`  
+  - **Verwendung:** Wird für den Haupttext verwendet.
+
+- **Sekundäre Textfarbe:**  
+  - **Hex:** `#757575`  
+  - **RGB:** `rgb(117, 117, 117)`  
+  - **Verwendung:** Wird für weniger wichtige Texte wie Labels oder Hilfetexte verwendet.
+
+---
+
+### Typografie
+
+Die Typografie definiert die Schriftarten und deren Verwendung im gesamten Design. Sie sorgt für Lesbarkeit und Konsistenz auf allen Geräten und Bildschirmgrössen.
+
+#### Primäre Schriftart:
+
+- **Name:** Roboto  
+- **Verwendung:** Wird für den gesamten Text im Hauptinhalt verwendet (Überschriften, Fliesstext, Buttons etc.).
+- **Schriftstile:**  
+  - **Regular** (normaler Text)  
+  - **Bold** (fett für Überschriften und wichtige Hervorhebungen)  
+  - **Italic** (kursiv für Zitate und besondere Betonungen)
+
+#### Sekundäre Schriftart:
+
+- **Name:** Arial  
+- **Verwendung:** Wird für sekundäre Textelemente wie kleinere Beschriftungen, Fussnoten und Formulare verwendet.
+- **Schriftstile:**  
+  - **Regular**  
+  - **Bold**
+
+#### Schriftgrössen:
+
+- **Hauptüberschrift (H1):**  
+  - **Grösse:** 32px  
+  - **Verwendung:** Wird für die Hauptüberschrift jeder Seite verwendet.
+
+- **Unterüberschrift (H2):**  
+  - **Grösse:** 24px  
+  - **Verwendung:** Wird für sekundäre Überschriften und Abschnitte verwendet.
+
+- **Fliesstext:**  
+  - **Grösse:** 16px  
+  - **Verwendung:** Wird für den Hauptinhalt und Beschreibungen verwendet.
+
+- **Kleinere Texte (z.B. Fussnoten):**  
+  - **Grösse:** 12px  
+  - **Verwendung:** Wird für kleinere Texte wie Fussnoten und Hinweise verwendet.
+
+#### Zeilenhöhe:
+
+- **Standard:** 1.5  
+- **Verwendung:** Wird für alle Texte verwendet, um ausreichenden Abstand zwischen den Zeilen zu gewährleisten und die Lesbarkeit zu verbessern.
+
+---
+
+### Anwendung der Farben und Typografie
+
+- **Farben:** Die oben definierten Farben sollten in allen UI-Komponenten einheitlich angewendet werden. Primärfarben sollen für die wichtigsten Aktionen und visuelle Hervorhebungen verwendet werden, während Akzentfarben für Sekundärelemente genutzt werden.
+- **Typografie:** Die Schriftarten und -größen müssen in Übereinstimmung mit den Designrichtlinien verwendet werden, um Konsistenz zu gewährleisten und die Benutzerfreundlichkeit zu maximieren.
+
