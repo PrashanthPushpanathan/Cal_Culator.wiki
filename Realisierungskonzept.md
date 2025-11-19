@@ -172,6 +172,9 @@ Technologie: OAuth 2.0 für Authentifizierung
   - Nährwerte überwacht
   - Fortschritte in Bezug auf Ziele und vergangene Einträge verfolgen kann
 
+---
+
+
 ## Farben und Typografie
 
 ### Farbpalette
