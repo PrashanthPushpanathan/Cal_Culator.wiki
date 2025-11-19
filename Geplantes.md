@@ -6,6 +6,10 @@ Die Meilensteine findest du [hier](https://github.com/PrashanthPushpanathan/Cal_
 Eine Userstory ist erst fertig wenn sie 
 
 #### 1 Bar Code scannen
+* [Issue 36](https://github.com/PrashanthPushpanathan/Cal_Culator/issues/36)
+   * [Issue 37](https://github.com/PrashanthPushpanathan/Cal_Culator/issues/37)
+   * [Issue 38](https://github.com/PrashanthPushpanathan/Cal_Culator/issues/38)
+   * [Issue 39](https://github.com/PrashanthPushpanathan/Cal_Culator/issues/39)
 Als Benutzer will ich mit der Kamera den Barcode eines Lebensmittels scannen, um das Produkt zu erkennen, damit ich es in meinen Ernährungskalender aufnehmen kann.
 
 - Mit der Kamera kann durch den Barcode ein Lebensmittel erkannt werden.
@@ -13,15 +17,19 @@ Als Benutzer will ich mit der Kamera den Barcode eines Lebensmittels scannen, um
 
 ---
 #### 2 Alle Nährwerte und Inhaltstoffe
+* [Issue 8](https://github.com/PrashanthPushpanathan/Cal_Culator/issues/36)
+   * [Issue 15](https://github.com/PrashanthPushpanathan/Cal_Culator/issues/37)
+   * [Issue 16](https://github.com/PrashanthPushpanathan/Cal_Culator/issues/38)
+   * [Issue 17](https://github.com/PrashanthPushpanathan/Cal_Culator/issues/39)
 Als Benutzer will ich alle Nährwährte und Inhaltsstoffe speichern können, um Mahlzeiten genauer zu speichern, damit ich mein Ernährung noch genauer dokumentieren kann.
 
 - Jedes gespeicherte Lebensmittel wird mit all seinen Inhaltstoffen und Nährwerten im Ernährungskalender gespeichert.
 ---
 #### 3 Kalenderansicht für die Ernährungshistorie
-* [Issue 8](https://github.com/PrashanthPushpanathan/Cal_Culator/issues/8)
-   * [Issue 15](https://github.com/PrashanthPushpanathan/Cal_Culator/issues/15)
-   * [Issue 16](https://github.com/PrashanthPushpanathan/Cal_Culator/issues/16)
-   * [Issue 17](https://github.com/PrashanthPushpanathan/Cal_Culator/issues/17)
+* [Issue 40](https://github.com/PrashanthPushpanathan/Cal_Culator/issues/40)
+   * [Issue 41](https://github.com/PrashanthPushpanathan/Cal_Culator/issues/41)
+   * [Issue 42](https://github.com/PrashanthPushpanathan/Cal_Culator/issues/42)
+   * [Issue 43](https://github.com/PrashanthPushpanathan/Cal_Culator/issues/43)
 
 Als Benutzer möchte ich auf einen Kalender zugreifen können, um vergangene Mahlzeiten und Kalorien zu sehen, damit ich einen Überblick über meine Ernährungsgewohnheiten habe.
 
