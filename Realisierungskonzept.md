@@ -26,6 +26,7 @@
    - Lokale Zwischenspeicherung der Bilder
    - Dient zur späteren Analyse oder zum erneuten Zugriff
 
+---
 
 ### Architektur
 
@@ -67,6 +68,10 @@ Das System folgt dem klassischen Drei-Schichten-Modell:
 - Applikationsschicht: Kapselt die Geschäftslogik
 - Persistenzschicht: Verantwortlich für Datenspeicherung
 
+
+---
+
+
 ### Sicherheit und Datenschutz
 
 Technologie: OAuth 2.0 für Authentifizierung
@@ -81,6 +86,10 @@ Technologie: OAuth 2.0 für Authentifizierung
 - Alle gespeicherten Daten sind verschlüsselt
 - Kommunikation zwischen App und Server erfolgt ausschliesslich über HTTPS
 - Bilder werden nur temporär gespeichert und nach der Analyse gelöscht
+
+
+---
+
 
 ### Benutzeroberfläche und Navigation
 
