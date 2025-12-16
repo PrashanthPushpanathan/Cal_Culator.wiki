@@ -8,6 +8,7 @@ Dieses Wiki enthält alle wichtigen Dokumentationen für das **Cal-Culator**-Pro
 - **[User Stories](./Geplantes#userstories)**: Detaillierte User Stories für die Funktionen und Merkmale der App.
 - **[Anforderungen](./Geplantes#anforderungen)**: Spezifische Anforderungen für die Funktionen, Technologie und das Design der App.
 - **[Interviews](./Interviews)**: Einblicke aus Nutzerforschung und Interviews mit potenziellen App-Nutzern.
+- **[Testkonzept](./Testkonzept)**: Die kritische Funktionalität, Testanforderungen, Methoden und Teamrollen, die erforderlich sind, um die Qualität und Genauigkeit der Cal-Culator-App sicherzustellen.
 - **[Realisierungskonzept](./Realisierungskonzept)**: Sehen Sie unseren Realisierungskonzept basierend auf die Kompetenzen.
 
 ## Wiki lokal klonen:
