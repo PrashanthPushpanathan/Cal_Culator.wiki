@@ -55,7 +55,7 @@ Es werden folgende Testverfahren verwendet:
 - **Automatisierte Tests:** Einige Testfälle, wie z.B. die Nährwertberechnung, werden durch automatisierte Tests abgedeckt, um Regressionstests zu erleichtern.
 
 ### Erstellung der Testdaten
-Die Testdaten werden folgendermaßen erstellt:
+Die Testdaten werden folgendermassen erstellt:
 - **Lebensmittelbilder:** Manuell ausgewählte Bilder, die typische Lebensmittel aus dem Alltag repräsentieren.
 - **Nährwertangaben:** Verwendung von verifizierten Quellen oder OpenFoodFacts API-Daten.
 - **Benutzerdaten:** Beispielhafte Benutzerdaten, die verschiedene Alters- und Gewichtsklassen abdecken.
@@ -75,7 +75,7 @@ Es werden folgende Testarten durchgeführt:
 ### Testaktivitäten
 Die durchgeführten Testaktivitäten umfassen:
 - **Vorbereitung:** Testplanung, Erstellung von Testdaten und Testfällen.
-- **Durchführung:** Manuelle und automatisierte Tests gemäß den Testfällen.
+- **Durchführung:** Manuelle und automatisierte Tests gemäss den Testfällen.
 - **Auswertung:** Protokollierung und Analyse der Testergebnisse, Identifikation von Problemen.
 
 ### Zeitplan der Tests
@@ -84,8 +84,8 @@ Die durchgeführten Testaktivitäten umfassen:
 
 ### Beteiligte Personen
 Für die Durchführung der Tests werden folgende Personen benötigt:
-- **Testmanager:** Verantwortlich für die Testplanung und -koordination.
-- **Tester:** Durchführung der Tests gemäß den Testfällen.
-- **Entwickler:** Unterstützung bei der Behebung von Fehlern und Anpassungen des Codes.
-- **Projektleiter:** Überwachung des Testfortschritts und Sicherstellung, dass alle Tests durchgeführt werden.
+- **Testmanager:** Verantwortlich für die Testplanung und -koordination. (Praschanth)
+- **Tester:** Durchführung der Tests gemäss den Testfällen. (Samim)
+- **Entwickler:** Unterstützung bei der Behebung von Fehlern und Anpassungen des Codes. (Alle)
+- **Projektleiter:** Überwachung des Testfortschritts und Sicherstellung, dass alle Tests durchgeführt werden.(Micha)
 
