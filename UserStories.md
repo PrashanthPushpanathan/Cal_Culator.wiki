@@ -1,9 +1,8 @@
-## Meilensteine
-Die Meilensteine findest du [hier](https://github.com/PrashanthPushpanathan/Cal_Culator/milestones).
 
-## UserStories
 ### Definition of Done
 Eine Userstory ist erst fertig, wenn sie alle Akzeptanzkriterien erfüllt, getestet wurde, der Code überprüft und dokumentiert ist und alle notwendigen Funktionen im System korrekt integriert und funktionsfähig sind.
+
+## UserStories
 
 #### 1 Bar Code scannen
 * [Issue 36](https://github.com/PrashanthPushpanathan/Cal_Culator/issues/36)
