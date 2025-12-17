@@ -7,7 +7,11 @@
    * [Realisierungskonzept](./Realisierungskonzept)
    * [Testkonzept](./Testkonzept)
    * [Dependencies](./Dependencies)
+   * [Deployment](./Deployment)
+   * [Umgebungsvariabeln](./Umgebungsvariablen)
 ## 📋 [Aufträge](./Aufträge) 
    * [Auftrag 01](./Auftrag-01)
    * [Auftrag 02](./Auftrag-02)
    * [Auftrag 03](./Auftrag-03)
+## 👥 Über uns
+   * [Unser Team](./Unser-Team)
