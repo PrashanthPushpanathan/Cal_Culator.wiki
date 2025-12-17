@@ -45,7 +45,7 @@ Für die Durchführung der Tests werden folgende Testdaten benötigt:
 | Testdaten                       | Beschreibung                                                                                              |
 |----------------------------------|----------------------------------------------------------------------------------------------------------|
 | **Beispielbilder von Lebensmitteln** | Bilder von verschiedenen Lebensmitteln wie Obst, Gemüse, Fertiggerichte (in verschiedenen Lichtverhältnissen) |
-| **Nährwertangaben**             | Nährwertangaben für unterschiedliche Lebensmittel (z.B. Kalorien, Eiweiß, Fett, Kohlenhydrate)              |
+| **Nährwertangaben**             | Nährwertangaben für unterschiedliche Lebensmittel (z.B. Kalorien, Eiweiss, Fett, Kohlenhydrate)              |
 | **Testbenutzerdaten**           | Benutzerdaten, die unterschiedliche Szenarien abdecken, wie z.B. verschiedene Kalorienziele oder Diäten     |
 
 ---
