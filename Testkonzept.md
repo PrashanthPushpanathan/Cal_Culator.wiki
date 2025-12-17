@@ -29,12 +29,12 @@ Die Testziele umfassen:
 
 Die Testfälle sollen die folgenden Szenarien abdecken:
 
-| Testfall                        | Beschreibung                                                                                              | Testmethode                                       | Erwartete Ergebnisse                                                                                              |
-|----------------------------------|----------------------------------------------------------------------------------------------------------|---------------------------------------------------|-------------------------------------------------------------------------------------------------------------------|
-| **Bilderkennung**               | Test der korrekten Identifikation von Lebensmitteln unter verschiedenen Lichtbedingungen.                | Manuelle Tests, Bildanalyse                       | Korrekte Identifikation des Lebensmittels, auch unter variierenden Lichtverhältnissen.                             |
-| **Datenmanipulation**           | Überprüfung der manuellen Eingabe und Bearbeitung von Nährwerten.                                          | Manuelle Tests, UI-Tests                          | Nährwertangaben können korrekt eingegeben und bearbeitet werden.                                                   |
-| **Offline-Nutzung**             | Überprüfung, ob gespeicherte Nährwertdaten im Offline-Modus korrekt angezeigt werden.                     | Manuelle Tests, Offline-Test                       | Nährwertdaten bleiben auch im Offline-Modus sichtbar und korrekt, nachdem sie einmal heruntergeladen wurden.       |
-| **Fehlermeldungen**             | Sicherstellen, dass Fehlermeldungen korrekt angezeigt werden, z.B. bei schlechten Bildern oder ungültigen Eingaben. | UI-Tests, Validierung der Fehlermeldungen | Fehlermeldungen erscheinen korrekt bei schlechten Bildern und ungültigen Eingaben, z.B. bei fehlenden Bildern. |
+| Testfall                        | Schritt-für-Schritt Anleitung                                                                                                                                      | Erwartete Ergebnisse                                                                                              |
+|----------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------|
+| **Bilderkennung**               | 1. Logge dich in die App ein. <br> 2. Klicke auf den Kamera-Button. <br> 3. Mache ein Foto von einem Lebensmittel. <br> 4. Das Bild wird an die OpenAI API gesendet. <br> 5. AI verarbeitet das Bild und gibt eine Analyse der Nährwerte zurück. | Korrekte Identifikation des Lebensmittels, auch unter variierenden Lichtverhältnissen.                             |
+| **Datenmanipulation**           | 1. Logge dich in die App ein. <br> 2. Wähle ein Lebensmittel aus. <br> 3. Bearbeite manuell die Nährwertangaben (z.B. Kalorien, Protein). <br> 4. Speichere die Änderungen. | Die Nährwertangaben können korrekt eingegeben und bearbeitet werden.                                                   |
+| **Offline-Nutzung**             | 1. Stelle sicher, dass die App im Offline-Modus ist. <br> 2. Rufe gespeicherte Nährwertdaten von einem bereits analysierten Bild ab. <br> 3. Überprüfe die angezeigten Nährwertdaten. | Nährwertdaten bleiben auch im Offline-Modus sichtbar und korrekt, nachdem sie einmal heruntergeladen wurden.       |
+| **Fehlermeldungen**             | 1. Logge dich in die App ein. <br> 2. Lade ein Bild hoch, das schlecht beleuchtet oder unscharf ist. <br> 3. Versuche, das Bild zu analysieren. <br> 4. Prüfe die angezeigte Fehlermeldung. | Fehlermeldungen erscheinen korrekt bei schlechten Bildern und ungültigen Eingaben, z.B. bei fehlenden Bildern. |
 
 ---
 
@@ -78,7 +78,8 @@ Die erwarteten Ergebnisse umfassen:
 | Testverfahren                  | Beschreibung                                                                                                                                                        |
 |---------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Manuelle Tests**             | Durchführung von Tests durch das Testteam, basierend auf vordefinierten Testfällen. Diese Tests decken Interaktionen mit der Benutzeroberfläche und die Eingabe von Daten ab. |
-| **Automatisierte Tests**       | Einige Testfälle, wie z.B. die Nährwertberechnung, werden durch automatisierte Tests abgedeckt. Diese Tests werden regelmässig durchgeführt, um Regressionen zu vermeiden. |
+| **Automatisierte Tests**       | Einige Testfälle, wie z.B. die Nährwertberechnung, werden durch automatisierte Tests abgedeckt. Diese Tests werden regelmäßig durchgeführt, um Regressionen zu vermeiden. |
+
 
 ### Erstellung der Testdaten
 Die Testdaten werden folgendermassen erstellt:
