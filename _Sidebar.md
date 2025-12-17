@@ -4,7 +4,6 @@
    * [Meilensteine](./meilensteine)
    * [UserStories](./userstories)
 ## 📖 Dokumentation 
-   * [Anforderungen](./Geplantes#anforderungen)
    * [Realisierungskonzept](./Realisierungskonzept)
    * [Testkonzept](./Testkonzept)
    * [Dependencies](./Dependencies)
