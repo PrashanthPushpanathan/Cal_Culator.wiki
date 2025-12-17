@@ -78,29 +78,7 @@ Die erwarteten Ergebnisse umfassen:
 | Testverfahren                  | Beschreibung                                                                                                                                                        |
 |---------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Manuelle Tests**             | Durchführung von Tests durch das Testteam, basierend auf vordefinierten Testfällen. Diese Tests decken Interaktionen mit der Benutzeroberfläche und die Eingabe von Daten ab. |
-| **Automatisierte Tests**       | Einige Testfälle, wie z.B. die Nährwertberechnung, werden durch automatisierte Tests abgedeckt. Diese Tests werden regelmäßig durchgeführt, um Regressionen zu vermeiden. |
-
-### Testdaten
-Für die Durchführung der Tests werden folgende Testdaten benötigt:
-- Beispielbilder von Lebensmitteln (z.B. Obst, Gemüse, Fertiggerichte).
-- Nährwertangaben für verschiedene Lebensmittel.
-- Testbenutzerdaten, die unterschiedliche Szenarien abdecken (z.B. unterschiedliche Kalorienziele).
-
-### Erwartete Testergebnisse
-Die erwarteten Ergebnisse umfassen:
-- Korrekte Nährwertberechnung und Anzeige für alle getesteten Lebensmittel.
-- Korrekte Speicherung und Abruf der Nährwertdaten.
-- Fehlerbehandlung in Szenarien mit schlechten Bildern oder ungültigen Eingaben.
-- Funktionierende Offline-Funktionalität.
-
-### Testumgebung und Testinfrastruktur
-- **Testumgebung:** Die Tests werden auf realen Android-Geräten und Emulatoren durchgeführt.
-- **Testinfrastruktur:** Das Backend wird lokal oder auf einem Testserver gehostet, die OpenAI API wird in einer Testumgebung aufgerufen.
-
-### Testverfahren
-Es werden folgende Testverfahren verwendet:
-- **Manuelle Tests:** Durchführung von Tests durch das Testteam basierend auf vordefinierten Testfällen.
-- **Automatisierte Tests:** Einige Testfälle, wie z.B. die Nährwertberechnung, werden durch automatisierte Tests abgedeckt, um Regressionstests zu erleichtern.
+| **Automatisierte Tests**       | Einige Testfälle, wie z.B. die Nährwertberechnung, werden durch automatisierte Tests abgedeckt. Diese Tests werden regelmässig durchgeführt, um Regressionen zu vermeiden. |
 
 ### Erstellung der Testdaten
 Die Testdaten werden folgendermassen erstellt:
