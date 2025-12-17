@@ -1,13 +1,14 @@
 # [Cal-Culator Wiki](https://github.com/PrashanthPushpanathan/Cal_Culator/wiki)
 * [Cal-Culator Origin](./Cal%E2%80%90Culator-Origins)
-## Geplantes
+## 🎯 Ziele 
    * [Meilensteine](./meilensteine)
    * [UserStories](./userstories)
+## 📖 Dokumentation 
    * [Anforderungen](./Geplantes#anforderungen)
    * [Realisierungskonzept](./Realisierungskonzept)
    * [Testkonzept](./Testkonzept)
    * [Dependencies](./Dependencies)
-## [Aufträge](./Aufträge)
+## 📋 [Aufträge](./Aufträge) 
    * [Auftrag 01](./Auftrag-01)
    * [Auftrag 02](./Auftrag-02)
    * [Auftrag 03](./Auftrag-03)
