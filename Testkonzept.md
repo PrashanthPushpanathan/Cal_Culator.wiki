@@ -61,10 +61,11 @@ Die Testdaten werden folgendermassen erstellt:
 - **Benutzerdaten:** Beispielhafte Benutzerdaten, die verschiedene Alters- und Gewichtsklassen abdecken.
 
 ### Dokumentation der Testergebnisse
-Die Testergebnisse werden dokumentiert, indem für jeden Testfall folgende Informationen erfasst werden:
+Die Testergebnisse werden im GitHub Wiki dokumentiert, indem für jeden Testfall folgende Informationen erfasst werden:
 - **Ergebnis (Bestanden/Fehlgeschlagen)**
 - **Bemerkungen (z.B. Fehlerbeschreibung oder spezifische Beobachtungen)**
 - **Screenshots oder Logs:** Bei Fehlern wird die Ursache mit Screenshots oder Logs dokumentiert.
+
 
 ### Testarten
 Es werden folgende Testarten durchgeführt:
