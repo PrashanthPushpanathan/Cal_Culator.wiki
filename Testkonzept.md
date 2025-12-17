@@ -25,12 +25,60 @@ Die Testziele umfassen:
 - Identifikation von Fehlern und Abweichungen vom gewünschten Verhalten.
 - Validierung der Systemstabilität und Benutzerfreundlichkeit, insbesondere bei unterschiedlichen Benutzerdaten und Umgebungsbedingungen.
 
-### Testfälle
+## Testfälle
+
 Die Testfälle sollen die folgenden Szenarien abdecken:
-- **Bilderkennung:** Test der korrekten Identifikation von Lebensmitteln unter verschiedenen Lichtbedingungen.
-- **Datenmanipulation:** Überprüfung der manuellen Eingabe und Bearbeitung von Nährwerten.
-- **Offline-Nutzung:** Überprüfung, ob gespeicherte Nährwertdaten im Offline-Modus korrekt angezeigt werden.
-- **Fehlermeldungen:** Sicherstellen, dass Fehlermeldungen korrekt angezeigt werden, z.B. bei schlechten Bildern oder ungültigen Eingaben.
+
+| Testfall                        | Beschreibung                                                                                              | Testmethode                                       | Erwartete Ergebnisse                                                                                              |
+|----------------------------------|----------------------------------------------------------------------------------------------------------|---------------------------------------------------|-------------------------------------------------------------------------------------------------------------------|
+| **Bilderkennung**               | Test der korrekten Identifikation von Lebensmitteln unter verschiedenen Lichtbedingungen.                | Manuelle Tests, Bildanalyse                       | Korrekte Identifikation des Lebensmittels, auch unter variierenden Lichtverhältnissen.                             |
+| **Datenmanipulation**           | Überprüfung der manuellen Eingabe und Bearbeitung von Nährwerten.                                          | Manuelle Tests, UI-Tests                          | Nährwertangaben können korrekt eingegeben und bearbeitet werden.                                                   |
+| **Offline-Nutzung**             | Überprüfung, ob gespeicherte Nährwertdaten im Offline-Modus korrekt angezeigt werden.                     | Manuelle Tests, Offline-Test                       | Nährwertdaten bleiben auch im Offline-Modus sichtbar und korrekt, nachdem sie einmal heruntergeladen wurden.       |
+| **Fehlermeldungen**             | Sicherstellen, dass Fehlermeldungen korrekt angezeigt werden, z.B. bei schlechten Bildern oder ungültigen Eingaben. | UI-Tests, Validierung der Fehlermeldungen | Fehlermeldungen erscheinen korrekt bei schlechten Bildern und ungültigen Eingaben, z.B. bei fehlenden Bildern. |
+
+---
+
+## Testdaten
+
+Für die Durchführung der Tests werden folgende Testdaten benötigt:
+
+| Testdaten                       | Beschreibung                                                                                              |
+|----------------------------------|----------------------------------------------------------------------------------------------------------|
+| **Beispielbilder von Lebensmitteln** | Bilder von verschiedenen Lebensmitteln wie Obst, Gemüse, Fertiggerichte (in verschiedenen Lichtverhältnissen) |
+| **Nährwertangaben**             | Nährwertangaben für unterschiedliche Lebensmittel (z.B. Kalorien, Eiweiß, Fett, Kohlenhydrate)              |
+| **Testbenutzerdaten**           | Benutzerdaten, die unterschiedliche Szenarien abdecken, wie z.B. verschiedene Kalorienziele oder Diäten     |
+
+---
+
+## Erwartete Testergebnisse
+
+Die erwarteten Ergebnisse umfassen:
+
+| Testergebnis                                          | Beschreibung                                                                                                                                       |
+|-------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Korrekte Nährwertberechnung und Anzeige**          | Alle getesteten Lebensmittel sollten mit den richtigen Nährwerten berechnet und angezeigt werden.                                                  |
+| **Korrekte Speicherung und Abruf der Nährwertdaten**  | Die Nährwertdaten sollten korrekt gespeichert und abgerufen werden, sowohl online als auch im Offline-Modus.                                        |
+| **Fehlerbehandlung bei schlechten Bildern**           | Die App sollte Fehlermeldungen anzeigen, wenn ein Bild von schlechter Qualität hochgeladen wird oder ungültige Daten eingegeben werden.             |
+| **Funktionierende Offline-Funktionalität**            | Die gespeicherten Nährwertdaten sollten im Offline-Modus korrekt angezeigt werden.                                                                  |
+
+---
+
+## Testumgebung und Testinfrastruktur
+
+| Testumgebung                               | Beschreibung                                                                                         |
+|--------------------------------------------|-----------------------------------------------------------------------------------------------------|
+| **Testgeräte**                             | Tests werden auf realen Android-Geräten und Emulatoren durchgeführt.                               |
+| **Backend**                                | Das Backend wird lokal oder auf einem Testserver gehostet.                                           |
+| **OpenAI API**                             | Die OpenAI API wird in einer Testumgebung aufgerufen, um die Funktionalität der Bilderkennung zu testen. |
+
+---
+
+## Testverfahren
+
+| Testverfahren                  | Beschreibung                                                                                                                                                        |
+|---------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Manuelle Tests**             | Durchführung von Tests durch das Testteam, basierend auf vordefinierten Testfällen. Diese Tests decken Interaktionen mit der Benutzeroberfläche und die Eingabe von Daten ab. |
+| **Automatisierte Tests**       | Einige Testfälle, wie z.B. die Nährwertberechnung, werden durch automatisierte Tests abgedeckt. Diese Tests werden regelmäßig durchgeführt, um Regressionen zu vermeiden. |
 
 ### Testdaten
 Für die Durchführung der Tests werden folgende Testdaten benötigt:
