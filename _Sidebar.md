@@ -11,8 +11,8 @@
        * [Manuelle](./Test-umsetzung)
    * CI/CD
        * [Workflows](./Workflows)
-       * [Continues Integration `CI`](./Continues-Integration)
-       * [Continues Deployment `CD`](./Continues-Delivery)
+       * [Continuous Integration `CI`](./Continuous-Integration)
+       * [Continuous Deployment `CD`](./Continuous-Delivery)
    * Projekt umgebung
        * [Umgebungsvariabeln](./Umgebungsvariablen)
        * [Artefakte](./Aterfakte)
