@@ -9,6 +9,7 @@
    * [Dependencies](./Dependencies)
    * [Deployment](./Deployment)
    * [Umgebungsvariabeln](./Umgebungsvariablen)
+   * [Aterfakte](./Aterfakte)
 ## 📋 [Aufträge](./Aufträge) 
    * [Auftrag 01](./Auftrag-01)
    * [Auftrag 02](./Auftrag-02)
