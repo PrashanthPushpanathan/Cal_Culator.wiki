@@ -275,3 +275,211 @@ Die Typografie definiert die Schriftarten und deren Verwendung im gesamten Desig
 
 - **Farben:** Die oben definierten Farben sollten in allen UI-Komponenten einheitlich angewendet werden. Primärfarben sollen für die wichtigsten Aktionen und visuelle Hervorhebungen verwendet werden, während Akzentfarben für Sekundärelemente genutzt werden.
 - **Typografie:** Die Schriftarten und -grössen müssen in Übereinstimmung mit den Designrichtlinien verwendet werden, um Konsistenz zu gewährleisten und die Benutzerfreundlichkeit zu maximieren.
+
+
+## 8. Technologiestack und Architektur
+
+Die Anwendung basiert auf einer **Drei-Schichten-Architektur**, welche eine saubere Trennung von Darstellung, Logik und Datenhaltung ermöglicht.
+
+### Architekturüberblick
+
+- **Frontend**
+  - Entwicklung mit **React Native**
+  - Plattformübergreifend (iOS & Android)
+  - Zuständig für UI und Benutzerinteraktion
+
+- **Backend & Logik**
+  - **Node.js**
+  - Vermittelt zwischen App und KI-Analyse
+  - Verantwortlich für Datenaufbereitung und Request-Handling
+
+- **KI-Integration**
+  - Nutzung der **OpenAI API (gpt-4.1-mini)**
+  - Analyse von Bildern zur Erkennung von Mahlzeiten und Nährwerten
+
+- **Datenhaltung**
+  - **AsyncStorage**
+  - Lokale, persistente Speicherung direkt auf dem Endgerät
+  - Keine zentrale Cloud-Datenbank
+
+---
+
+## 9. Externe Abhängigkeiten
+
+Zur Sicherstellung von Stabilität und Funktionalität werden folgende Libraries verwendet:
+
+- **OpenAI SDK**
+  - Kommunikation mit KI-Modellen zur Bildanalyse
+
+- **Expo Camera**
+  - Zugriff auf die Smartphone-Kamera
+
+- **React Native AsyncStorage**
+  - Lokale Speicherung strukturierter Daten
+
+- **Expo FileSystem**
+  - Speicherung und Verwaltung von Bilddateien
+
+---
+
+## 10. Datenmodell und Datenfluss (ERD & DSGVO)
+
+### Datenmodell
+
+Das System verwendet ein objektorientiertes Modell mit einer **1:1-Beziehung** zwischen Bild und Nährwerten.
+
+- **PhotoItem**
+  - `key` (ID)
+  - `uri` (lokaler Dateipfad)
+  - Eingebettetes `Nutrition`-Objekt
+
+- **Nutrition**
+  - `calories`
+  - `protein`
+  - `fats`
+  - `carbs`
+
+---
+
+### Datenfluss
+
+1. **Erfassung**
+   - Benutzer nimmt ein Foto auf
+
+2. **Analyse**
+   - Bild wird als Base64 an die OpenAI API gesendet
+
+3. **Verarbeitung**
+   - API liefert ein JSON-Objekt zurück
+
+4. **Persistenz**
+   - Speicherung von Bildpfad und Nährwerten lokal
+
+---
+
+### DSGVO und ISDS
+
+- Speicherung erfolgt ausschließlich lokal auf dem Endgerät
+- Keine zentrale Speicherung personenbezogener Daten
+- DSGVO-konforme Verarbeitung
+- Volle Datenkontrolle beim Benutzer
+
+---
+
+## 4. Datenverschlüsselung
+
+Zum Schutz der Daten werden folgende Maßnahmen eingesetzt:
+
+- **Encryption in Transit**
+  - HTTPS (TLS/SSL) für alle API-Kommunikationen
+
+- **Encryption at Rest**
+  - Nutzung der Sicherheitsmechanismen von iOS und Android
+  - Erweiterte Verschlüsselung der lokalen Datenbank geplant
+
+---
+
+## 5. Sicherheitsrichtlinien
+
+- **Minimierung der Angriffsfläche**
+  - Keine zentrale Cloud-Datenbank
+  - Reduziertes Risiko von Massendatenlecks
+
+- **Authentifizierung**
+  - Bearer Tokens für API-Aufrufe
+  - Geplante OAuth 2.0 / JWT-Integration
+
+- **Notfallplanung**
+  - Wiederherstellung nach App-Abstürzen
+  - Sicherung des letzten Zustands
+
+---
+
+## 6. Interface, Layout und Prototypen
+
+- **Layout**
+  - Screens: Heute, Kalender, Ziele, Profil
+  - Zentraler Kamera-Button für schnellen Zugriff
+
+- **Farben**
+  - Hauptfarbe: `#FF5722`
+  - Erfolgsmeldungen: `#4CAF50`
+
+- **Typografie**
+  - Schriftart **Roboto**
+  - Optimiert für mobile Displays
+
+---
+
+## 7. Projektorganisation und Ressourcen
+
+### Rollen
+
+- **Auftraggeber**
+  - Beat Walter
+
+- **Projektleitung**
+  - Micha Beyeler (Initialisierung)
+  - Samim Aslan (Realisierung)
+
+- **Entwicklungsteam**
+  - Samim Aslan
+  - Prashanth Pushpanathan
+  - Micha Beyeler
+  - Angel Villalba
+
+---
+
+### Ressourcen
+
+- **Microsoft Teams**
+  - Kommunikation
+
+- **OneDrive**
+  - Dokumentenablage
+
+---
+
+## 8. Risikoidentifikation
+
+| Risiko | Kritikalität | Gegenmaßnahme |
+|------|-------------|---------------|
+| Technische Hürden | Hoch | Frühzeitige Tests und Backups |
+| Personalausfall | Mittel | Dokumentation und flexible Aufgabenverteilung |
+| Keine Internetverbindung | Mittel | Offline-Zugriff auf lokale Daten |
+
+---
+
+## 9. Wartungsplan und Supportstruktur
+
+### Wartung
+
+- Regelmäßige Updates nach Go-Live
+- Anpassungen an neue iOS- und Android-Versionen
+- Monitoring typischer Fehler
+
+### Support
+
+- **First-Level-Support**
+  - Benutzerhandbuch mit Tipps
+
+- **Technischer Support**
+  - Dokumentierte Fehlercodes
+
+---
+
+## 10. Release-Planung
+
+Der Projektverlauf orientiert sich am **HERMES-Phasenmodell**:
+
+1. **Initialisierung**
+   - Projektfreigabe
+
+2. **Konzept**
+   - Systemarchitektur
+
+3. **Realisierung**
+   - Implementierung und Tests
+
+4. **Einführung**
+   - Übergabe und Abnahme
