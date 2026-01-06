@@ -359,7 +359,7 @@ Das System verwendet ein objektorientiertes Modell mit einer **1:1-Beziehung** z
 
 ### DSGVO und ISDS
 
-- Speicherung erfolgt ausschließlich lokal auf dem Endgerät
+- Speicherung erfolgt ausschliesslich lokal auf dem Endgerät
 - Keine zentrale Speicherung personenbezogener Daten
 - DSGVO-konforme Verarbeitung
 - Volle Datenkontrolle beim Benutzer
@@ -368,7 +368,7 @@ Das System verwendet ein objektorientiertes Modell mit einer **1:1-Beziehung** z
 
 ## 11. Datenverschlüsselung
 
-Zum Schutz der Daten werden folgende Maßnahmen eingesetzt:
+Zum Schutz der Daten werden folgende Massnahmen eingesetzt:
 
 - **Encryption in Transit**
   - HTTPS (TLS/SSL) für alle API-Kommunikationen
@@ -442,7 +442,7 @@ Zum Schutz der Daten werden folgende Maßnahmen eingesetzt:
 
 ## 15. Risikoidentifikation
 
-| Risiko | Kritikalität | Gegenmaßnahme |
+| Risiko | Kritikalität | Gegenmassnahme |
 |------|-------------|---------------|
 | Technische Hürden | Hoch | Frühzeitige Tests und Backups |
 | Personalausfall | Mittel | Dokumentation und flexible Aufgabenverteilung |
@@ -454,7 +454,7 @@ Zum Schutz der Daten werden folgende Maßnahmen eingesetzt:
 
 ### Wartung
 
-- Regelmäßige Updates nach Go-Live
+- Regelmässige Updates nach Go-Live
 - Anpassungen an neue iOS- und Android-Versionen
 - Monitoring typischer Fehler
 
