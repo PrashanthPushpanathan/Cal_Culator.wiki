@@ -1,4 +1,3 @@
-```markdown
 ## 4.4 Integrationspraktiken (CI/CD)
 
 Dieses Projekt verwendet Continuous Integration (CI) und – wo sinnvoll – Continuous Delivery (CD), um eine hohe Codequalität und eine reproduzierbare Build‑Pipeline sicherzustellen. Die folgenden Richtlinien gelten für alle Teammitglieder.
@@ -124,4 +123,3 @@ Damit alle im Team die Integrationspraktiken verstehen und anwenden:
   - `android/app/build.gradle` – App-spezifische Build-Konfiguration (Plugins, `android {}`, Dependencies).
 
 Diese Struktur stellt sicher, dass die Integration reproduzierbar, transparent und für alle Teammitglieder nachvollziehbar ist.
-```
