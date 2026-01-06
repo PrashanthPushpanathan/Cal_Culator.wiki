@@ -58,9 +58,9 @@ Im CI/CD-Prozess werden die APK- und AAB-Dateien automatisch erstellt, in einer 
 
 ### Integrations-Checkliste
 
-- Automatischer Build über CI/CD
-- Erstellung von dev-APK, prod-APK und AAB
-- Bündelung in einer ZIP-Datei
-- Ablage als GitHub Actions Artefakt
-- Versionierung nach SemVer
-- Automatische Löschung nach 90 Tagen
+- [ ] Automatischer Build über CI/CD
+- [ ] Erstellung von dev-APK, prod-APK und AAB
+- [ ] Bündelung in einer ZIP-Datei
+- [ ] Ablage als GitHub Actions Artefakt
+- [ ] Versionierung nach SemVer
+- [ ] Automatische Löschung nach 90 Tagen
