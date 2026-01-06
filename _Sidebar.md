@@ -10,7 +10,7 @@
    * [Deployment](./Deployment)
    * [Umgebungsvariabeln](./Umgebungsvariablen)
    * [Artefakte](./Aterfakte)
-   * [Integrationspraktik](./Integrationspraktiken)
+   * [Integrationspraktik](./Integrationspraktiken (CI/CD))
 ## 📋 [Aufträge](./Aufträge) 
    * [Auftrag 01](./Auftrag-01)
    * [Auftrag 02](./Auftrag-02)
