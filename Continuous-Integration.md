@@ -1,10 +1,4 @@
-## 4.4 CI/CD
-
-Dieses Projekt verwendet Continuous Integration (CI) und – wo sinnvoll – Continuous Delivery (CD), um eine hohe Codequalität und eine reproduzierbare Build‑Pipeline sicherzustellen. Die folgenden Richtlinien gelten für alle Teammitglieder.
-
----
-
-### 4.4.1 Continuous Integration (CI)
+## Continuous Integration (CI)
 
 **Ziel:** Jede relevante Änderung im Repository wird automatisch gebaut und geprüft, um Integrationsfehler frühzeitig zu erkennen.
 
