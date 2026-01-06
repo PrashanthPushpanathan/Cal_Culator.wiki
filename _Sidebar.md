@@ -1,18 +1,23 @@
 # [Cal-Culator Wiki](https://github.com/PrashanthPushpanathan/Cal_Culator/wiki)
-* [Cal-Culator Origin](./Cal%E2%80%90Culator-Origins)
 ## 🎯 Ziele 
    * [Meilensteine](./meilensteine)
    * [UserStories](./userstories)
 ## 📖 Dokumentation 
-   * [Realisierungskonzept](./Realisierungskonzept)
+   * Planung
+       * [Cal-Culator Origin](./Cal%E2%80%90Culator-Origins)
+       * [Realisierungskonzept](./Realisierungskonzept)
    * Tests
-       * [Testkonzept](./Testkonzept)
-       * [Test umsetzung](./Test-Umsetzung)
-   * [Dependencies](./Dependencies)
-   * [Deployment](./Deployment)
-   * [Umgebungsvariabeln](./Umgebungsvariablen)
-   * [Artefakte](./Aterfakte)
-   * [Integrationspraktik](./Integrationspraktiken-(CI-CD))
+       * [Konzept](./Testkonzept)
+       * [Manuelle](./Test-umsetzung)
+   * Continues Integration (CI)
+       * [Integrationspraktik](./Integrationspraktiken-(CI))
+   * Continues Deployment (CD)
+       * [Deployment](./Deployment)
+       * [Release Workflow](./ReleaseWorkflow)
+   * Projekt umgebung
+       * [Umgebungsvariabeln](./Umgebungsvariablen)
+       * [Artefakte](./Aterfakte)
+       * [Dependencies](./Dependencies)
 ## 📋 [Aufträge](./Aufträge) 
    * [Auftrag 01](./Auftrag-01)
    * [Auftrag 02](./Auftrag-02)
