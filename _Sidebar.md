@@ -9,11 +9,10 @@
    * Tests
        * [Konzept](./Testkonzept)
        * [Manuelle](./Test-umsetzung)
-   * Continues Integration (CI)
-       * [Integrationspraktik](./Integrationspraktiken-(CI))
-   * Continues Deployment (CD)
-       * [Deployment](./Deployment)
-       * [Release Workflow](./ReleaseWorkflow)
+   * CI/CD
+       * [Workflows](./Workflows)
+       * [Continues Integration `CI`](./Integrationspraktiken)
+       * [Continues Deployment `CD`](./Deployment)
    * Projekt umgebung
        * [Umgebungsvariabeln](./Umgebungsvariablen)
        * [Artefakte](./Aterfakte)
