@@ -366,7 +366,7 @@ Das System verwendet ein objektorientiertes Modell mit einer **1:1-Beziehung** z
 
 ---
 
-## 4. Datenverschlüsselung
+## 11. Datenverschlüsselung
 
 Zum Schutz der Daten werden folgende Maßnahmen eingesetzt:
 
@@ -379,7 +379,7 @@ Zum Schutz der Daten werden folgende Maßnahmen eingesetzt:
 
 ---
 
-## 5. Sicherheitsrichtlinien
+## 12. Sicherheitsrichtlinien
 
 - **Minimierung der Angriffsfläche**
   - Keine zentrale Cloud-Datenbank
@@ -395,7 +395,7 @@ Zum Schutz der Daten werden folgende Maßnahmen eingesetzt:
 
 ---
 
-## 6. Interface, Layout und Prototypen
+## 13. Interface, Layout und Prototypen
 
 - **Layout**
   - Screens: Heute, Kalender, Ziele, Profil
@@ -411,7 +411,7 @@ Zum Schutz der Daten werden folgende Maßnahmen eingesetzt:
 
 ---
 
-## 7. Projektorganisation und Ressourcen
+## 14. Projektorganisation und Ressourcen
 
 ### Rollen
 
@@ -440,7 +440,7 @@ Zum Schutz der Daten werden folgende Maßnahmen eingesetzt:
 
 ---
 
-## 8. Risikoidentifikation
+## 15. Risikoidentifikation
 
 | Risiko | Kritikalität | Gegenmaßnahme |
 |------|-------------|---------------|
@@ -468,7 +468,7 @@ Zum Schutz der Daten werden folgende Maßnahmen eingesetzt:
 
 ---
 
-## 10. Release-Planung
+## 16. Release-Planung
 
 Der Projektverlauf orientiert sich am **HERMES-Phasenmodell**:
 
