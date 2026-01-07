@@ -475,6 +475,7 @@ Zum Schutz der Daten werden folgende Massnahmen eingesetzt:
 
 ### Wer?
 Nur Mitglieder aus unserem DevTeam sind befugt einen Release zu erstellen.
+
 `bei einem preRelease sind ausnahmen gestattet (z.B. für eine Demo-Version oder eine Manuelle Tests)`
 
 ### Release Workflow
