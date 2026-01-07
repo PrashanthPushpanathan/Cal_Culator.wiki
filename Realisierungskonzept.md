@@ -469,7 +469,7 @@ Zum Schutz der Daten werden folgende Massnahmen eingesetzt:
 ---
 
 ## 16. Release-Planung
-
+[`CD`](./Continuous-Delivery)
 Der Projektverlauf orientiert sich am **HERMES-Phasenmodell**:
 
 1. **Initialisierung**
