@@ -1,5 +1,3 @@
-# Testprotokoll: Blackbox-Testing (Systemtest)
-
 In dieser Sektion werden die Ergebnisse der funktionalen Blackbox-Tests dokumentiert, die auf Basis der im Testkonzept definierten User Stories und Szenarien durchgeführt wurden.
 
 ### Test-Übersicht
@@ -14,7 +12,6 @@ In dieser Sektion werden die Ergebnisse der funktionalen Blackbox-Tests dokument
 ## Testerggebnisse im Überblick
 
 Die folgende Tabelle fasst die Durchführung der im Testkonzept festgelegten Szenarien zusammen.
-
 | Testfall | Beschreibung (Szenario) | Status | Ergebnis |
 | --- | --- | --- | --- |
 | **TF 1: Bilderkennung** | Automatische Analyse eines Lebensmittel-Fotos via OpenAI API. | ✅ Bestanden | Korrekte Identifikation auch unter variierenden Lichtverhältnissen. |
