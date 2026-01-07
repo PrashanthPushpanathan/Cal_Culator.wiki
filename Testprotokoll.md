@@ -15,7 +15,7 @@ In dieser Sektion werden die Ergebnisse der funktionalen Blackbox-Tests dokument
 Die folgende Tabelle fasst die Durchführung der im Testkonzept festgelegten Szenarien zusammen.
 
 | Testfall | Beschreibung (Szenario) | Status | Ergebnis | Testdaten |
-| --- | --- | --- | --- | --- |
+| --- | --- | --- | ---- | --- |
 | **TF 1: Bilderkennung** | Automatische Analyse eines Lebensmittel-Fotos via OpenAI API. | ✅ Bestanden | Korrekte Identifikation auch unter variierenden Lichtverhältnissen. | [->]() |
 | **TF 2: Datenmanipulation** | Manuelle Korrektur und Speicherung von Nährwerten (Kalorien, Protein etc.). | ✅ Bestanden | Werte wurden im Speicher übernommen und im Fortschritt aktualisiert. | [->]() |
 | **TF 3: Offline-Nutzung** | Zugriff auf bereits analysierte Bilder und Daten ohne Internetverbindung. | ✅ Bestanden | Lokale Daten (AsyncStorage) bleiben vollständig sichtbar und korrekt. | - |
