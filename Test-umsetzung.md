@@ -5,9 +5,9 @@ In dieser Sektion werden die Ergebnisse der funktionalen Blackbox-Tests dokument
 ### Test-Übersicht
 - **Projekt**: Cal-Culator
 - **Getestete Version**: 1.0.0
-- **Tester**: Prashanth Pushpanathan
+- **Tester**: Samim Aslan
 - **Testumgebung**: iOS 18.4.1
-- **Datum**: 23.05.2025
+- **Datum**: 03.01.2026
 
 ---
 
