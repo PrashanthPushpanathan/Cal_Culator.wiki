@@ -8,7 +8,7 @@
        * [Realisierungskonzept](./Realisierungskonzept)
    * Tests
        * [Konzept](./Testkonzept)
-       * [Manuelle](./Test-umsetzung)
+       * [Testprotokoll](./Testprotokoll)
    * CI/CD
        * [Workflows](./Workflows)
        * [Continuous Integration `CI`](./Continuous-Integration)
