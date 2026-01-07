@@ -1,17 +1,19 @@
+
 In dieser Sektion werden die Ergebnisse der funktionalen Blackbox-Tests dokumentiert, die auf Basis der im Testkonzept definierten User Stories und Szenarien durchgeführt wurden.
 
 ### Test-Übersicht
 - **Projekt**: Cal-Culator
 - **Getestete Version**: 1.0.0
-- **Tester**: Samim Aslan
+- **Tester**: Prashanth Pushpanathan
 - **Testumgebung**: iOS 18.4.1
-- **Datum**: 03.01.2026
+- **Datum**: 23.05.2025
 
 ---
 
 ## Testerggebnisse im Überblick
 
 Die folgende Tabelle fasst die Durchführung der im Testkonzept festgelegten Szenarien zusammen.
+
 | Testfall | Beschreibung (Szenario) | Status | Ergebnis |
 | --- | --- | --- | --- |
 | **TF 1: Bilderkennung** | Automatische Analyse eines Lebensmittel-Fotos via OpenAI API. | ✅ Bestanden | Korrekte Identifikation auch unter variierenden Lichtverhältnissen. |
