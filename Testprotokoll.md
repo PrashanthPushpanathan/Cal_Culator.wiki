@@ -24,6 +24,58 @@ Die folgende Tabelle fasst die Durchführung der im Testkonzept festgelegten Sze
 
 ---
 
+## Verwendete Testdaten
+
+### Testfall 1: Bilderkennung (TF 1)
+
+Für die Durchführung des Tests zur automatischen Bilderkennung wurde folgendes Testmaterial verwendet:
+
+- **Testbild**: Foto von zwei reifen Bananen  
+- **Aufnahmesituation**:
+  - Smartphone-Aufnahme
+  - Innenraum (Küche)
+  - Natürliches Tageslicht
+  - Leichte Schattenbildung
+- **Bildinhalt**:
+  - Lebensmittel klar und vollständig sichtbar
+  - Kein Verpackungsmaterial
+  - Neutraler Hintergrund (Küchenoberfläche)
+
+**Automatisch erkannte Nährwerte (Systemvorschlag):**
+
+| Nährwert | Wert |
+| --- | --- |
+| Kalorien | 210 kcal |
+| Protein | 2.6 g |
+| Fett | 0.6 g |
+| Kohlenhydrate | 54 g |
+
+---
+
+### Testfall 2: Datenmanipulation (TF 2)
+
+Basierend auf den in Testfall 1 ermittelten Daten wurden die Nährwerte manuell angepasst, um die Änderungs- und Speicherfunktion der App zu testen.
+
+**Ausgangsdaten (aus TF 1):**
+
+| Nährwert | Wert |
+| --- | --- |
+| Kalorien | 210 kcal |
+| Protein | 2.6 g |
+| Fett | 0.6 g |
+| Kohlenhydrate | 54 g |
+
+**Manuell angepasste Testwerte (erfundene Werte zu Testzwecken):**
+
+| Nährwert | Neuer Wert |
+| --- | --- |
+| Kalorien | 230 kcal |
+| Protein | 3.0 g |
+| Fett | 1.0 g |
+| Kohlenhydrate | 58 g |
+
+---
+
 ## Detaillierte Befunde & Kommunikation an das Team
 
 Obwohl alle spezifizierten Testfälle erfolgreich abgeschlossen wurden ("fulfilled"), ergaben sich aus der Testauswertung folgende Hinweise für die Entwicklung:
