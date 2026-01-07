@@ -471,12 +471,29 @@ Zum Schutz der Daten werden folgende Massnahmen eingesetzt:
 ## 16. Release-Planung
 ### Von wo?
 * Ein Release kann darf nur vom `main`-Branch passieren.
-* Eine preRelease darf von den Branches `develop` & `main` passieren.
+* Eine preRelease darf von jedem Branch aus erstellt werden.
 
 ### Wer?
 Nur Mitglieder aus unserem DevTeam sind befugt einen Release zu erstellen.
 
-`bei einem preRelease sind ausnahmen gestattet (z.B. für eine Demo-Version oder eine Manuelle Tests)`
+`bei einem preRelease sind ausnahmen gestattet (z.B. für eine Demo-Version oder protoTypen Manuelle Tests)`
 
 ### Release Workflow
 Nach einem Release wird automatisch eine passende APK und ggf. eine AAB Datei erstellt mit dem [Release-Workflow](./Workflows#build--attach-assets-on-release-publish).
+
+### Naming 
+#### Release
+Cal-Culator_v`tagname`
+
+#### preRelease
+Cal-Culator_dev_v`tagname`
+
+#### Tags
+Tags sind immer nach [SemVer](https://semver.org/) bennant.
+
+```
+It’s common practice to prefix your version names with the letter v. Some good tag names might be v1.0.0 or v2.3.4.
+
+If the tag isn’t meant for production use, add a pre-release version after the version name. Some good pre-release versions might be v0.2.0-alpha or v5.9-beta.3.
+```
+
