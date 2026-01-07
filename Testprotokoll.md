@@ -1,12 +1,12 @@
-
+# Testprotokoll: Blackbox‐Testing (Systemtest)
 In dieser Sektion werden die Ergebnisse der funktionalen Blackbox-Tests dokumentiert, die auf Basis der im Testkonzept definierten User Stories und Szenarien durchgeführt wurden.
 
 ### Test-Übersicht
 - **Projekt**: Cal-Culator
 - **Getestete Version**: 1.0.0
-- **Tester**: Prashanth Pushpanathan
-- **Testumgebung**: iOS 18.4.1
-- **Datum**: 23.05.2025
+- **Tester**: Micha Beyeler
+- **Testumgebung**: Android 16.0.1
+- **Datum**: 23.12.2025
 
 ---
 
