@@ -17,7 +17,8 @@
        * [Umgebungsvariabeln](./Umgebungsvariablen)
        * [Artefakte](./Aterfakte)
        * [Dependencies](./Dependencies)
-   * [Risiko](.Risiko)
+   * Risiko
+       * [Risiko Übersicht](./Risiko)
 
 ## 📋 [Aufträge](./Aufträge) 
    * [Auftrag 01](./Auftrag-01)
