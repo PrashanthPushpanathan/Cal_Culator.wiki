@@ -20,7 +20,7 @@
    * Risiko (M345)
        * [Risiko Übersicht](./Risiko)
    * Verteilte Systeme (M231)
-       * [Konzept](.Verteilte-Systeme-Konzept)
+       * [Konzept](./Verteilte-Systeme-Konzept)
 
 ## 📋 [Aufträge](./Aufträge) 
    * [Auftrag 01](./Auftrag-01)
