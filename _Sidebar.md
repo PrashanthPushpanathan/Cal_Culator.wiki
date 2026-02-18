@@ -19,7 +19,7 @@
        * [Dependencies](./Dependencies)
    * Risiko (M345)
        * [Risiko Übersicht](./Risiko)
-   * Verteilte Systeme (M231)
+   * Verteilte Systeme (M321)
        * [Konzept](./Verteilte-Systeme-Konzept)
 
 ## 📋 [Aufträge](./Aufträge) 
