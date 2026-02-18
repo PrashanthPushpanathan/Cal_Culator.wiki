@@ -8,14 +8,14 @@ Cal-Culator ist eine mobile Ernährungs-Tracking-App, die mithilfe von Künstlic
 
 ### Geplantes Vorgehen
 
-| Phase | Zeitraum | Beschreibung |
-|-------|----------|--------------|
-| Phase 1 | KW 09-10| Projektsetup, Docker-Compose, Datenbank-Design |
-| Phase 2 | KW 11-12 | Auth Service, User Service, API Gateway mit JWT-Authentifizierung |
-| Phase 3 | KW 13-17 | Food Service (KI-Analyse, Lebensmittelsuche), Nutrition Service |
-| Phase 4 | KW 18-19 | Frontend (React Native), UI/UX-Design, Kamera-Integration |
-| Phase 5 | KW 20-21 | Gamification, Allergie/Halal-Erkennung, Stripe-Integration |
-| Phase 6 | KW 22-23 | Testing, Logging/Monitoring, Bugfixes, App Store Deployment |
+| Phase | Zeitraum | Samim | Prashanth | Micha | Bemerkung |
+|-------|----------|-------|-----------|-------|-----------|
+| Phase 1 | KW 09–10 | Splash Screen, Onboarding-Flow, Dark/Light Mode | Monolith in Microservices aufteilen, MongoDB-Setup, Food Service erstellen | Auth Service (separater Service), API Gateway Routing | |
+| Phase 2 | KW 11–12 | Gamification-UI (XP, Levels, Badges, Animationen) | Nutrition Service, separate Datenbanken pro Service | JWT-Zentrale Authentifizierung, RabbitMQ-Setup | Samim: IPA (KW 11–13) |
+| Phase 3 | KW 13–17 | Allergie/Halal-UI, Warnungen auf Meal Cards | RabbitMQ-Events, Allergie- & Halal-Erkennung (Backend) | User Service, Stripe-Integration, RabbitMQ-Events | Micha: IPA (KW 12–14), Prashanth: IPA (KW 14–15) |
+| Phase 4 | KW 18–19 | UI/UX-Polish, Barcode-Scanner UI, Kalender-Screen | API-Caching, Performance-Optimierung, Idempotenz | Docker-Compose, CORS-Konfiguration, Logging-Setup | |
+| Phase 5 | KW 20–21 | App Store Vorbereitung, Screenshots | Logging & Monitoring (zentralisiert), Bugfixes | Testing (Postman/Bruno), Sicherheits-Audit | |
+| Phase 6 | KW 22–23 | App Store Deployment (iOS & Android) | Dokumentation (Technologien, Architektur) | Dokumentation (Konfiguration, Sicherheit), finale QA | |
 
 ### Teamaufteilung
 
