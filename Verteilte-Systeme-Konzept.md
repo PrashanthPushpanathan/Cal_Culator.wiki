@@ -1,10 +1,10 @@
-# Calcuton — Projektdokumentation
+# Cal-Culator — Projektdokumentation
 
 ## 1. Projektbeschreibung und geplantes Vorgehen (Dokumentation)
 
 ### Projektbeschreibung
 
-Calcuton ist eine mobile Ernährungs-Tracking-App, die mithilfe von Künstlicher Intelligenz (OpenAI Vision) Mahlzeiten analysiert. Benutzer können ein Foto ihres Essens aufnehmen, und die App erkennt automatisch Kalorien, Makronährstoffe und Inhaltsstoffe. Zusätzlich bietet die App Allergie-Warnungen, Halal-Erkennung, Wasser- und Schritt-Tracking sowie ein Gamification-System mit XP, Levels und Badges.
+Cal-Culator ist eine mobile Ernährungs-Tracking-App, die mithilfe von Künstlicher Intelligenz (OpenAI Vision) Mahlzeiten analysiert. Benutzer können ein Foto ihres Essens aufnehmen, und die App erkennt automatisch Kalorien, Makronährstoffe und Inhaltsstoffe. Zusätzlich bietet die App Allergie-Warnungen, Halal-Erkennung, Wasser- und Schritt-Tracking sowie ein Gamification-System mit XP, Levels und Badges.
 
 ### Geplantes Vorgehen
 
@@ -240,10 +240,10 @@ Jeder Microservice verfügt über eine **eigene, separate Datenbank** (Database-
 
 | Service | Datenbank | Collections / Beschreibung |
 |---------|-----------|---------------------------|
-| **Auth Service** | `calcuton_auth` | `sessions` — Aktive Sitzungen und Refresh-Tokens |
-| **User Service** | `calcuton_users` | `users` — Profile, Allergien, Halal-Präferenzen, Abonnements |
-| **Food Service** | `calcuton_food` | `food_cache` — Zwischengespeicherte Suchergebnisse, Analyse-Resultate |
-| **Nutrition Service** | `calcuton_nutrition` | `meals` — Mahlzeiten, `daily_nutrition` — Tageswerte, `progress` — XP, Streaks, Badges |
+| **Auth Service** | `cal-culator_auth` | `sessions` — Aktive Sitzungen und Refresh-Tokens |
+| **User Service** | `cal-culator_users` | `users` — Profile, Allergien, Halal-Präferenzen, Abonnements |
+| **Food Service** | `cal-culator_food` | `food_cache` — Zwischengespeicherte Suchergebnisse, Analyse-Resultate |
+| **Nutrition Service** | `cal-culator_nutrition` | `meals` — Mahlzeiten, `daily_nutrition` — Tageswerte, `progress` — XP, Streaks, Badges |
 
 ### Begründung
 
@@ -322,7 +322,7 @@ from fastapi.middleware.cors import CORSMiddleware
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
-        "https://calcuton.app",
+        "https://cal-culator.app",
         "exp://localhost:8081",        # Expo Dev
         "http://localhost:19006",       # Expo Web
     ],
