@@ -28,9 +28,8 @@ Cal-Culator ist eine mobile Ernährungs-Tracking-App, die mithilfe von Künstlic
 ### Priorisierung bei Ausfall
 
 Falls ein Teammitglied ausfällt:
-- **Beibehalten:** Kernfunktionen (Meal-Tracking, KI-Analyse, Login)
+- **Beibehalten:** Kernfunktionen (Meal-Tracking, KI-Analyse, Login), Allergie-Warnungen, Halal-Erkennung, Pro-Abonnement
 - **Weggelassen:** Gamification (XP, Badges), erweiterte Animationen
-- **Beibehalten:** Allergie-Warnungen, Halal-Erkennung, Pro-Abonnement
 
 Alle Teammitglieder dokumentieren ihren Code über Git, sodass Aufgaben bei Bedarf übernommen werden können.
 
