@@ -10,12 +10,12 @@ Cal-Culator ist eine mobile Ernährungs-Tracking-App, die mithilfe von Künstlic
 
 | Phase | Zeitraum | Beschreibung |
 |-------|----------|--------------|
-| Phase 1 | Woche 1–2 | Projektsetup, Docker-Compose, Datenbank-Design, CI/CD Pipeline |
-| Phase 2 | Woche 3–4 | Auth Service, User Service, API Gateway mit JWT-Authentifizierung |
-| Phase 3 | Woche 5–6 | Food Service (KI-Analyse, Lebensmittelsuche), Nutrition Service |
-| Phase 4 | Woche 7–8 | Frontend (React Native), UI/UX-Design, Kamera-Integration |
-| Phase 5 | Woche 9–10 | Gamification, Allergie/Halal-Erkennung, Stripe-Integration |
-| Phase 6 | Woche 11–12 | Testing, Logging/Monitoring, Bugfixes, App Store Deployment |
+| Phase 1 | KW 05-06| Projektsetup, Docker-Compose, Datenbank-Design, CI/CD Pipeline |
+| Phase 2 | KW 07-08 | Auth Service, User Service, API Gateway mit JWT-Authentifizierung |
+| Phase 3 | KW 09-10 | Food Service (KI-Analyse, Lebensmittelsuche), Nutrition Service |
+| Phase 4 | KW 11-12 | Frontend (React Native), UI/UX-Design, Kamera-Integration |
+| Phase 5 | KW 13-14 | Gamification, Allergie/Halal-Erkennung, Stripe-Integration |
+| Phase 6 | KW 15-16 | Testing, Logging/Monitoring, Bugfixes, App Store Deployment |
 
 ### Teamaufteilung
 
